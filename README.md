@@ -1,4 +1,34 @@
-# GifsApp
+# 🎉 GIF Search App - Angular
+
+A frontend application built with **Angular** that allows users to search for animated GIFs and display them in a responsive grid view.  
+This app consumes a public GIF API to get trending and searched GIFs, and presents them in an interactive UI.
+
+This project was created for my **frontend developer portfolio** to demonstrate API integration and Angular skills.
+
+---
+
+## 🚀 Features
+
+- 🔍 Search for GIFs by keyword
+- 🌐 Fetch GIFs from a public GIF API
+- 🖼️ Display GIF results in a responsive layout
+- 📱 Clean and user-friendly UI
+- 🧩 Angular components and services for API handling
+
+---
+
+## 🛠️ Technologies Used
+
+- Angular
+- TypeScript
+- HTML5 & CSS3
+- GIF API (Giphy)
+
+---
+
+## 🌐 API Used
+
+This app consumes an external GIF API such as **Giphy**
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.5.
 
